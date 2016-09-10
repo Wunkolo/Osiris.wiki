@@ -3,6 +3,6 @@
 ####3) Click 'add address manually' bottom right.
 ####4) halo5forge.exe+3A25DA0 in the box and change it to type text and change the length to 50.
 ####5) Double click the value bit in the address at the bottom.
-####7) Change it to levels\multi\fo02_glacier\fo02_glacier
-####8) Tick the box on the far left.  Go back ingame and start the tutorial.
-####9) Congratulations you have launched Forge offline mode with a different map.
+####6) Change it to levels\multi\fo02_glacier\fo02_glacier
+####7) Tick the box on the far left.  Go back ingame and start the tutorial.
+####8) Congratulations you have launched Forge offline mode with a different map.
