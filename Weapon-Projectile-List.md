@@ -1,5 +1,5 @@
-search for 2F0EDE1E70726F6A in memory as an 8 byte integer
-replace 2F0EDE1E (thats the AR proj) with any other pro
+#####search for 2F0EDE1E70726F6A in memory as an 8 byte integer
+#####replace 2F0EDE1E (thats the AR proj) with any other pro
 
 #####Assault Rifle 0x1EDE0E2F
 #####Beam Rifle 0x16D42DA9 
