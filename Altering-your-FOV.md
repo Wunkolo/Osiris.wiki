@@ -3,5 +3,5 @@
 ####3) Click 'add address manually' bottom right.
 ####4) halo5forge.exe+58ECF90 in the box and change it to type float.
 ####5) Double click the value bit in the address at the bottom.
-####7) Change it from 78 to whatever fov you want.
-####8) Congratulations you have set your FOV to higher then a console fov.
+####6) Change it from 78 to whatever fov you want.
+####7) Congratulations you have set your FOV to higher then a console fov.
