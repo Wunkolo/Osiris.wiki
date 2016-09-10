@@ -1,1 +1,1 @@
-##Welcome to the Osiris wiki!
+![](https://vgy.me/FMxGA8.png)
