@@ -1,4 +1,4 @@
-####1) Sit on the Menu just at the tutorial bit. 
+####1) Fire up Halo 5 Forge and load up to the tutorials screen.
 ####2) Open cheat engine and open the halo5forge.exe process.
 ####3) Click add address manually bottom right.
 ####4) halo5forge.exe+3A25DB0 in the box and click ok.
