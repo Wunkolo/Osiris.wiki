@@ -4,7 +4,7 @@
 * [Enabling 120FPS](https://github.com/Wunkolo/Osiris/wiki/Enabling-120FPS)
 
 
-## Compiled Builds of Tools
+## Downloads
 * [Osiris](soon) - Last Commit : Fixed type redefinition bug from winternl.h - 8 Hours ago.
 * [FiveTool + Module Extractor](soonl) - Last Commit : Fixed compiler errors and improved x86 support - 3 Days ago.
 
