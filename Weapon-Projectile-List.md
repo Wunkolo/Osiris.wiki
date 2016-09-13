@@ -1,3 +1,28 @@
+| Name                                 | Address      |
+|--------------------------------------|--------------|
+| Assault Rifle                        | 0x2F0EDE1E   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+| None                                 | 0x00000000   |
+
+
+
+
 #####Assault Rifle 0x2F0EDE1E
 #####Beam Rifle 0x16D42DA9 
 #####Fuel Rod 0x1B1A3635 
@@ -23,4 +48,3 @@
 #####Blue Nade 0x1A40B482 
 #####Forerunner Blast 0x1E24BC4A
 #####Jorges Chaingun 0x05A0F84F
-#####Monitor 0x33A1E744
