@@ -14,4 +14,4 @@ Add these 3 8-byte addresses to Cheat Engine.
 
 Change them all to 8333. The reason you're changing this to 8333 because the game divides the FPS you want by 1000000 (i.e. 1000000/120 = 8333.33333_) to get the value you are poking.
 
-### Credits to Xbox7887 for finding this.
+### Credits to Xbox7887 for finding this address.
