@@ -8,6 +8,8 @@
 
 ## Index List's
 * [Weapon Projectile List](https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List)
+* [Biped List](https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List)
+* [Thread Local Storage global offsets](https://github.com/Wunkolo/Osiris/wiki/Thread-Local-Storage-global-offsets)
 
 ## Downloads
 * [Osiris](https://mega.nz/#!uscFkbyJ!5ngm7EDeadKDZQ-uQuq6LtAi1EvNLoe8fiJceI8Uqgw) - **Last Commit** : Removed unsupported MessageBox from DisableThreadLibraryCalls failure - **8 Hours Ago**.
