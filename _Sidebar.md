@@ -1,3 +1,6 @@
+## Useful Doc's
+* [AusarDocs](https://github.com/AnvilOnline/AusarDocs)
+
 ## Tutorials
 * [Changing FOV](https://github.com/Wunkolo/Osiris/wiki/Altering-your-FOV)
 * [Changing Forge Tutorial Map](https://github.com/Wunkolo/Osiris/wiki/Alternate-map-in-Forge-Offline-Tutorial)
