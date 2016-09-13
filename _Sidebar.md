@@ -6,6 +6,8 @@
 * [Changing Forge Tutorial Map](https://github.com/Wunkolo/Osiris/wiki/Alternate-map-in-Forge-Offline-Tutorial)
 * [Enabling 120FPS](https://github.com/Wunkolo/Osiris/wiki/Enabling-120FPS)
 
+## Index List's
+* [Weapon Projectile List](https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List)
 
 ## Downloads
 * [Osiris](https://mega.nz/#!uscFkbyJ!5ngm7EDeadKDZQ-uQuq6LtAi1EvNLoe8fiJceI8Uqgw) - **Last Commit** : Removed unsupported MessageBox from DisableThreadLibraryCalls failure - **8 Hours Ago**.
