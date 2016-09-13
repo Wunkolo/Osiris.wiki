@@ -1,3 +1,11 @@
+# Prerequisite 
+
+* Cheatengine
+
+***
+
+# How to Achieve 
+
 ####1) Fire up Halo 5 Forge and load up to the tutorials screen.
 ####2) Open cheat engine and open the halo5forge.exe process.
 ####3) Click 'add address manually' bottom right.
@@ -6,3 +14,6 @@
 ####6) Change it to levels\multi\fo02_glacier\fo02_glacier
 ####7) Tick the box on the far left.  Go back ingame and start the tutorial.
 ####8) Congratulations you have launched Forge offline mode with a different map.
+
+
+##Credits to ihatecompvir for finding this offset.
