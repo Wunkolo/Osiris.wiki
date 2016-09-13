@@ -1,11 +1,11 @@
 | Name                                 | Address      |
 |--------------------------------------|--------------|
 | Assault Rifle                        | 0x2F0EDE1E   |
-| None                                 | 0x00000000   |
-| None                                 | 0x00000000   |
-| None                                 | 0x00000000   |
-| None                                 | 0x00000000   |
-| None                                 | 0x00000000   |
+| Beam Rifle                           | 0x16D42DA9   |
+| Fuel Rod                             | 0x1B1A3635   |
+| Tank Shell                           | 0x1FF23FE5   |
+| Brute Blast                          | 0x1D963B2D   |
+| Heavy Blast                          | 0x1A4CB49A   |
 | None                                 | 0x00000000   |
 | None                                 | 0x00000000   |
 | None                                 | 0x00000000   |
@@ -20,15 +20,6 @@
 | None                                 | 0x00000000   |
 | None                                 | 0x00000000   |
 
-
-
-
-#####Assault Rifle 0x2F0EDE1E
-#####Beam Rifle 0x16D42DA9 
-#####Fuel Rod 0x1B1A3635 
-#####Tank Shell? 0x1FF23FE5 
-#####Brute Blast 0x1D963B2D 
-#####Heavy Blast 0x1A4CB49A 
 #####Plasma Nade Bundle? 0x1A5934B3 
 #####Heavy Red Explosion 0x1DEF3BDF
 #####Hunter Rod 0x2E8DDD1C 
