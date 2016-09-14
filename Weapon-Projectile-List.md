@@ -1,6 +1,6 @@
 | Name                                 | Address      |
 |--------------------------------------|--------------|
-| Assault Rifle                        | 0x2F0EDE1E   |
+| ####Assault Rifle                    | 0x2F0EDE1E   |
 | Beam Rifle                           | 0x16D42DA9   |
 | Fuel Rod                             | 0x1B1A3635   |
 | Tank Shell                           | 0x1FF23FE5   |
