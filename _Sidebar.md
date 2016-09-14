@@ -5,6 +5,7 @@
 * [Changing FOV](https://github.com/Wunkolo/Osiris/wiki/Altering-your-FOV)
 * [Changing Forge Tutorial Map](https://github.com/Wunkolo/Osiris/wiki/Alternate-map-in-Forge-Offline-Tutorial)
 * [Enabling 120FPS](https://github.com/Wunkolo/Osiris/wiki/Enabling-120FPS)
+* [Projectile Swap for Beginners](https://github.com/Wunkolo/Osiris/wiki/AR-Projectile-Swap)
 
 ## Index List's
 * [Weapon Projectile List](https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List)
