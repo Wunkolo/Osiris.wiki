@@ -11,6 +11,7 @@
 * [Weapon Projectile List](https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List)
 * [Biped List](https://github.com/Wunkolo/Osiris/wiki/Biped-List)
 * [Thread Local Storage global offsets](https://github.com/Wunkolo/Osiris/wiki/Thread-Local-Storage-global-offsets)
+* [Static Global Offsets](https://github.com/Wunkolo/Osiris/wiki/Static-Global-Offsets)
 
 ## Downloads
 * [Osiris](https://mega.nz/#!K5EUTJ4a!ncjM_GVGXN46Afu8FF7gp1vQAHryZ7mz9vixKGQ9n3w) - **Last Commit** : Added player data global offset to log.
