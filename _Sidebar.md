@@ -6,6 +6,7 @@
 * [Changing Forge Tutorial Map](https://github.com/Wunkolo/Osiris/wiki/Alternate-map-in-Forge-Offline-Tutorial)
 * [Enabling 120FPS](https://github.com/Wunkolo/Osiris/wiki/Enabling-120FPS)
 * [Projectile Swap for Beginners](https://github.com/Wunkolo/Osiris/wiki/AR-Projectile-Swap)
+* [Spawning a Biped from Grenade](https://github.com/Wunkolo/Osiris/wiki/Spawning-a-Biped-from-a-Grenade)
 
 ## Index List's
 * [Weapon Projectile List](https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List)
