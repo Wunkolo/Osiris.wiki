@@ -1,6 +1,6 @@
 # Prerequisite 
 
-* [Cheat Engine](http://www.cheatengine.org/)
+* [Cheat Engine](http://www.cheatengine.org/){:target="_blank"}
 
 ***
 
