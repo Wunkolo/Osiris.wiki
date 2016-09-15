@@ -31,7 +31,7 @@
 
 Then click the 6 in the memory view and Ctrl+V the above into here.
 
-###3. Then continue with step 7.
+####3. Then continue with step 7.
 
 ***
 
