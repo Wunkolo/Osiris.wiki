@@ -8,6 +8,7 @@
 
 ####1) Fire up Halo 5 Forge and load up to the tutorials screen.
 ####2) Open cheat engine and open the halo5forge.exe process.
+![](https://vgy.me/o5bJR0.png)
 ####3) Click 'add address manually' bottom right.
 ####4) halo5forge.exe+3A25DA0 in the box and change it to type text and change the length to 50.
 ####5) Double click the value bit in the address at the bottom.
