@@ -16,4 +16,6 @@ So today we are going to be swapping the AR Projectile to fire the tank shell.
 ####5. On the first line you will see **1E DE 0E 2F** This is what is known as the tag index this is what you will be swapping.
 ####6. Now we are going to take them numbers and swap them with **'D7 54 6B 2A'** this is the tag index for the tank shell projectile. Now if you go back into game you should see that your AR is now firing scorpion tank shells.
 
+***
+
 **Useful further resource:** https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List
