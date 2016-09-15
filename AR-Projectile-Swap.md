@@ -9,7 +9,7 @@
 
 So today we are going to be swapping the AR Projectile to fire the tank shell. 
 
-####1. Make sure you are on glacier or any map you may have swapped to.
+#####1. Make sure you are on glacier or any map you may have swapped to.
 ####2. Go into cheat engine and to the right search in the box **'2F0EDE1E70726F6A'** making sure you have 'Hex' ticked and the value type set to **'8 Bytes'**. Hit 'First Scan'.
 ####3. A value should be found to the left. Double click it so that it goes to the bottom. 
 ####4. Click the value at the bottom and ctrl+b. You should now be opened into the memory view. (Like this https://vgy.me/hkelZG.png)
