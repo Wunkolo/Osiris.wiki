@@ -1,5 +1,6 @@
 # Prerequisite 
 
+* [Cheat Engine](http://www.cheatengine.org/)
 * Have your FPS ingame set to 60.
 
 ***
