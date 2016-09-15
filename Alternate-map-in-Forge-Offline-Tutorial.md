@@ -21,5 +21,6 @@
 ![](https://vgy.me/SwhXXf.png)
 ####8) Congratulations you have launched Forge offline mode with a different map.
 
+***
 
 ##Credits to ihatecompvir for finding this address.
