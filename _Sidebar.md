@@ -16,6 +16,6 @@
 * [Static Global Offsets](https://github.com/Wunkolo/Osiris/wiki/Static-Global-Offsets)
 
 ## Downloads
-* [Osiris](https://mega.nz/#!K5EUTJ4a!ncjM_GVGXN46Afu8FF7gp1vQAHryZ7mz9vixKGQ9n3w) - **Last Commit** : Added player data global offset to log.
+* [Osiris](https://mega.nz/#!Dw8gCTxL!NKMyubKFLaNM2TpEqDJ0zsgJwnlDVwKOUd_KxP_fQ-0) - **Last Commit** : ASpecified Windows 10 SDK version.
 * [FiveTool + Module Extractor](https://mega.nz/#!LodQWQxa!M1BwoAQZal5tYH14hvPFUWsQ93uhHgYbOptG0SfVSUA) - **Last Commit** : Fixed compiler errors and improved x86 support.
 
