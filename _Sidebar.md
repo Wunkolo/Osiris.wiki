@@ -16,6 +16,6 @@
 * [Static Global Offsets](https://github.com/Wunkolo/Osiris/wiki/Static-Global-Offsets)
 
 ## Downloads
-* [Osiris](https://mega.nz/#!Dw8gCTxL!NKMyubKFLaNM2TpEqDJ0zsgJwnlDVwKOUd_KxP_fQ-0) - **Last Commit** : ASpecified Windows 10 SDK version.
+* [Osiris](https://mega.nz/#!K9sGUBrQ!COAeBLoODYIvMaWGkRu2a5_ww9dlCQ6s5_5W2vXmrNM) - **Last Commit** : Added nullptr equality checks in the Pointer class; moved more stuff into Ausar Threading.
 * [FiveTool + Module Extractor](https://mega.nz/#!LodQWQxa!M1BwoAQZal5tYH14hvPFUWsQ93uhHgYbOptG0SfVSUA) - **Last Commit** : Fixed compiler errors and improved x86 support.
 
