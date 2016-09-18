@@ -16,3 +16,6 @@
 
 ***
 ### Credits goto Xbox7887 for finding the address.
+
+**Note:** If you experience any issues. Don't post them to the Issues part of this git. Go to https://discord.gg/U9DsgzJ. We have experienced modders in there
+who can help you.
