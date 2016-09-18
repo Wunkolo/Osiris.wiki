@@ -19,3 +19,6 @@ So today we are going to be swapping the AR Projectile to fire the tank shell.
 ***
 
 #####**Useful further resource:** https://github.com/Wunkolo/Osiris/wiki/Weapon-Projectile-List
+
+**Note:** If you experience any issues. Don't post them to the Issues part of this git. Go to https://discord.gg/U9DsgzJ. We have experienced modders in there
+who can help you.
