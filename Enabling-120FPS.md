@@ -18,3 +18,6 @@ Change them all to 8333. The reason you're changing this to 8333 because the gam
 ***
 
 ### Credits to Xbox7887 for finding this address.
+
+**Note:** If you experience any issues. Don't post them to the Issues part of this git. Go to https://discord.gg/U9DsgzJ. We have experienced modders in there
+who can help you.
