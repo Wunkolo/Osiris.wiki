@@ -36,3 +36,6 @@ Then click the 6 in the memory view and Ctrl+V the above into here.
 ***
 
 ##Credits to ihatecompvir for finding this address.
+
+**Note:** If you experience any issues. Don't post them to the Issues part of this git. Go to https://discord.gg/U9DsgzJ. We have experienced modders in there
+who can help you.
