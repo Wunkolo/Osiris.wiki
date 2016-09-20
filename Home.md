@@ -1,4 +1,4 @@
-![](https://vgy.me/FMxGA8.png)
+
 
 # Osiris [![Build status](https://ci.appveyor.com/api/projects/status/krdkgqrxbbj7s2tp?svg=true)](https://ci.appveyor.com/project/Wunkolo/osiris) [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/Wunkolo/Osiris/master/LICENSE)
 
